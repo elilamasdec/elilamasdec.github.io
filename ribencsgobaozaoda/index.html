@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本csgo暴躁大姐姐免费_暴躁大姐姐教学_日本CSGO暴躁大姐姐社区</title>
+<meta name="description" content="日本csgo暴躁大姐姐免费内容合集，暴躁大姐姐视角讲CSGO枪法、投掷物与心态管理，覆盖日服对战经验、免费攻略与社区讨论。">
+<meta name="keywords" content="日本csgo暴躁大姐姐免费,暴躁大姐姐教学,日本CSGO暴躁大姐姐社区">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#ff3d6e;
+  --brand-deep:#c2104a;
+  --brand-soft:#ffe3ea;
+  --ink:#15161c;
+  --ink-2:#3b3f4d;
+  --ink-3:#6d7385;
+  --line:#e6e8f0;
+  --bg:#fbfbfd;
+  --panel:#ffffff;
+  --cyan:#12b6c8;
+  --amber:#ffb02e;
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:900;font-size:1.02rem;letter-spacing:.02em;
+  color:var(--ink);flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#ff7a4d);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(255,61,110,.35);
+}
+nav.main-nav{margin-left:auto;}
+.nav-list{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-list a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  color:var(--ink-2);font-size:.92rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav-list a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;color:var(--ink-2);cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-deep);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%, rgba(255,61,110,.20), transparent 60%),
+    radial-gradient(700px 380px at 92% 8%, rgba(18,182,200,.20), transparent 62%),
+    linear-gradient(180deg,#fff, var(--bg));
+  padding:clamp(2.2rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.8rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:0 4px 14px rgba(21,22,28,.05);
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--brand);display:block;}
+h1{
+  font-size:clamp(1.75rem,4.2vw,3rem);line-height:1.24;margin:.85rem 0 1rem;
+  letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.1rem);max-width:44ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:800;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#ff6b3d);color:#fff;box-shadow:0 10px 24px rgba(255,61,110,.30);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,61,110,.38);text-decoration:none;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.hero-media{
+  position:relative;border-radius:24px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(21,22,28,.18);
+  border:1px solid rgba(255,255,255,.7);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(21,22,28,.78);color:#fff;border-radius:14px;
+  padding:.6rem .9rem;font-size:.82rem;font-weight:700;backdrop-filter:blur(6px);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.4rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:60ch;margin-bottom:1.8rem;}
+.sec-tag{
+  font-size:.78rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--cyan);display:block;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.32;margin:0 0 .6rem;}
+.sec-head p{color:var(--ink-2);margin:.2rem 0 0;font-size:.98rem;}
+h3{font-size:1.1rem;margin:0 0 .5rem;}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(21,22,28,.10);border-color:#ffd2de;}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.3rem 0 0;}
+.card .k{font-size:.76rem;font-weight:800;color:var(--brand-deep);background:var(--brand-soft);border-radius:999px;padding:.2rem .6rem;display:inline-block;margin-bottom:.6rem;}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.4rem;
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .85rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  font-family:inherit;font-size:.92rem;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);min-width:11rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(18,182,200,.18);}
+.result-hint{font-size:.84rem;color:var(--ink-3);width:100%;}
+.article-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(21,22,28,.10);}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.article-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.article-body h3{font-size:1.03rem;line-height:1.45;}
+.article-body p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.meta .tag{background:#f2f4f9;border-radius:6px;padding:.1rem .45rem;color:var(--ink-2);font-weight:700;}
+.actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.85rem;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .75rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:var(--brand-soft);border-color:#ffb9cb;color:var(--brand-deep);}
+.act.saved{background:#e6f7f9;border-color:#a6e4ec;color:#0b7f8d;}
+
+/* timeline / schedule */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.2rem;
+}
+.tl-time{
+  font-weight:900;color:#fff;background:linear-gradient(135deg,var(--cyan),#0a8f9e);
+  border-radius:10px;padding:.3rem .65rem;font-size:.84rem;white-space:nowrap;
+}
+.timeline p{margin:.2rem 0 0;color:var(--ink-2);font-size:.92rem;}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split-media img{border-radius:20px;box-shadow:0 20px 46px rgba(21,22,28,.16);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.check-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-2);}
+.check-list li::before{content:"▹";color:var(--brand);font-weight:900;}
+
+/* community / quotes */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.quote p{margin:0 0 .6rem;font-size:.94rem;color:var(--ink-2);}
+.quote footer{font-size:.82rem;color:var(--ink-3);font-weight:700;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.15rem;
+  font-family:inherit;font-size:.98rem;font-weight:800;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;transition:transform .2s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#15161c,#2a0d1a 55%,#42122a);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;}
+.cta-band p{color:#e3c9d2;max-width:52ch;margin:.4rem 0 0;}
+.cta-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.35);color:#fff;}
+.cta-band .btn-ghost:hover{border-color:#fff;color:#fff;}
+
+/* footer */
+footer.site-footer{background:#101116;color:#b9bccb;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+.site-footer a{color:#b9bccb;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8b90a2;display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#15161c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:900;
+  cursor:pointer;box-shadow:0 10px 24px rgba(21,22,28,.16);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:190;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;gap:1.4rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem;}
+  nav.main-nav.open{display:block;}
+  .nav-list{flex-direction:column;gap:.15rem;}
+  .nav-list a{padding:.6rem .8rem;border-radius:10px;}
+  .header-inner{position:relative;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-box input{width:100%;min-width:0;}
+  .search-box{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  body{font-size:.97rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">CS</span>
+      <span>日本csgo暴躁大姐姐免费</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#guides">暴躁教学</a></li>
+        <li><a href="#schedule">日服时间</a></li>
+        <li><a href="#topics">精选话题</a></li>
+        <li><a href="#community">社区声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>日服实战 · 暴躁视角 · 免费公开</span>
+        <h1 id="h1">日本csgo暴躁大姐姐免费攻略，<em>把暴躁变成段位</em></h1>
+        <p class="lead">暴躁大姐姐是一档面向日本 CS:GO 玩家的实战内容品牌。这里把枪法、投掷物、残局判断和情绪管理拆成可复现的步骤，所有核心内容免费开放，让你在日服排位里少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">进入暴躁教学</a>
+          <a class="btn btn-ghost" href="#schedule">查看日服时间表</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>320+</b><span>免费图文教程</span></div>
+          <div class="stat"><b>48</b><span>暴躁复盘专栏</span></div>
+          <div class="stat"><b>15k</b><span>日服玩家社群</span></div>
+          <div class="stat"><b>0元</b><span>核心内容门槛</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=70" alt="日本csgo暴躁大姐姐免费推荐的日服CSGO实战场景与枪械视角" loading="eager">
+        <span class="hero-badge">当日更新 · 免费阅读</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Brand Story</span>
+        <h2 id="intro-title">暴躁大姐姐是谁：一个把情绪写进战术的品牌</h2>
+        <p>暴躁不是坏习惯，而是没被翻译成指令的直觉。日本csgo暴躁大姐姐免费内容体系，正是把这股直觉变成可执行操作。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="k">品牌定位</span>
+          <h3>面向日服排位的实战内容</h3>
+          <p>暴躁大姐姐专注日本服务器对局环境，从 ping 波动、队友沟通习惯到地图轮转节奏，都按日服真实情况拆解，避免照搬其他赛区的套路。</p>
+        </article>
+        <article class="card">
+          <span class="k">内容标准</span>
+          <h3>步骤可复现，结论能验证</h3>
+          <p>每条教学都附带练习目标与检验方式：练什么、练多久、到什么指标算过关。暴躁教学不靠玄学手感，强调可复现的细节与复盘记录。</p>
+        </article>
+        <article class="card">
+          <span class="k">免费承诺</span>
+          <h3>核心内容长期免费开放</h3>
+          <p>日本csgo暴躁大姐姐免费专栏覆盖枪法基础、道具点位、经济管理与心态调节，读者无需付费即可获取完整步骤，社区讨论同样公开透明。</p>
+        </article>
+        <article class="card">
+          <span class="k">表达方式</span>
+          <h3>直来直去，但对事不对人</h3>
+          <p>暴躁大姐姐的点评风格凌厉，指出问题不留情面，但始终围绕操作本身，不做人身攻击。玩家读完能清楚知道自己下一步该改哪一个动作。</p>
+        </article>
+        <article class="card">
+          <span class="k">适用人群</span>
+          <h3>从新手到卡段位的老玩家</h3>
+          <p>刚开始接触 CS:GO 的玩家可以从基础控件与地图报点入门；长期卡在同一段位的玩家则适合直接进入暴躁复盘栏目，系统清理坏习惯。</p>
+        </article>
+        <article class="card">
+          <span class="k">社区氛围</span>
+          <h3>允许暴躁，鼓励复盘</h3>
+          <p>社区里可以吐槽对局、可以抱怨队友，但每条吐槽都会被引导回到"如果重来一次你会怎么做"，让情绪自然转化为经验而非争执。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Guides</span>
+        <h2 id="guides-title">暴躁教学精选：筛选你需要的免费攻略</h2>
+        <p>按主题筛选，或直接输入关键词搜索。结果会即时更新，点赞与收藏状态保存在当前页面。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="chips" id="chips" role="tablist" aria-label="主题筛选">
+          <button class="chip is-on" data-cat="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-cat="aim" role="tab" aria-selected="false">枪法</button>
+          <button class="chip" data-cat="nade" role="tab" aria-selected="false">投掷物</button>
+          <button class="chip" data-cat="mind" role="tab" aria-selected="false">心态</button>
+          <button class="chip" data-cat="eco" role="tab" aria-selected="false">经济</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索攻略</label>
+          <input id="searchInput" type="search" placeholder="搜索攻略关键词…" autocomplete="off">
+        </div>
+        <p class="result-hint" id="resultHint" aria-live="polite">当前共显示 6 篇免费攻略。</p>
+      </div>
+
+      <div class="article-list" id="articleList">
+
+        <article class="article" data-cat="aim" data-title="准星预瞄 日服枪法练习">
+          <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=800&q=70" alt="暴躁大姐姐讲解CSGO准星预瞄与拉枪节奏的枪法训练" loading="lazy">
+          <div class="article-body">
+            <div class="meta"><span class="tag">枪法</span><span>2026-12-01</span><span>12 分钟</span></div>
+            <h3>预瞄不是抬枪：日服压缩时间下的准星摆放</h3>
+            <p>暴躁大姐姐把预瞄拆成三段：出角前定位、转角瞬间修正、开火前的半个身位停留。三段各练两天，你会发现拉枪的次数明显减少。</p>
+            <div class="actions">
+              <button class="act like" data-count="128">♥ 点赞 <span class="n">128</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="nade" data-title="烟雾弹 封锁 点位 日服地图">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="日本csgo暴躁大姐姐免费投掷物教学中烟雾弹封锁点位示意" loading="lazy">
+          <div class="article-body">
+            <div class="meta"><span class="tag">投掷物</span><span>2026-11-29</span><span>10 分钟</span></div>
+            <h3>一颗烟换十秒：投掷物封锁的性价比排序</h3>
+            <p>暴躁大姐姐给出投掷物优先级：先封锁敌方补枪通道，再封视野，最后才是拖延。顺序错了，烟弹就会变成给对手的进场号角。</p>
+            <div class="actions">
+              <button class="act like" data-count="96">♥ 点赞 <span class="n">96</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="mind" data-title="暴躁 心态 排位 情绪管理">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=800&q=70" alt="暴躁大姐姐心态管理教学中的排位对局复盘画面" loading="lazy">
+          <div class="article-body">
+            <div class="meta"><span class="tag">心态</span><span>2026-11-27</span><span>9 分钟</span></div>
+            <h3>把"暴躁"翻译成三句话再开口</h3>
+            <p>大姐姐建议把骂人的冲动改写成三段信息：我在哪、我看到什么、我需要什么支援。信息密度提高后，队伍胜率与心情会一起变好。</p>
+            <div class="actions">
+              <button class="act like" data-count="211">♥ 点赞 <span class="n">211</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="eco" data-title="经济 管理 强起 日服排位">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="日本CSGO暴躁大姐姐社区的经济管理教学配图与装备选择" loading="lazy">
+          <div class="article-body">
+            <div class="meta"><span class="tag">经济</span><span>2026-11-25</span><span>11 分钟</span></div>
+            <h3>轮到第五局还在强起？经济账本要这样算</h3>
+            <p>暴躁大姐姐用一个简单的队伍经济表，把强起、半起与纯存的判定讲清楚。看懂这张表，你在日服排位里至少能少送掉三个回合。</p>
+            <div class="actions">
+              <button class="act like" data-count="77">♥ 点赞 <span class="n">77</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="aim" data-title="残局 一对一 冷静 判断">
+          <img src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=800&q=70" alt="暴躁大姐姐残局一对一处理与冷静判断训练场景" loading="lazy">
+          <div class="article-body">
+            <div class="meta"><span class="tag">枪法</span><span>2026-11-22</span><span>8 分钟</span></div>
+            <h3>1v1 残局的三秒钟：先想时间，再想枪法</h3>
+            <p>残局里最贵的资源是时间。暴躁大姐姐教你先数秒、再决定绕后还是对峙，把心跳压下来，枪法自然稳定。</p>
+            <div class="actions">
+              <button class="act like" data-count="154">♥ 点赞 <span class="n">154</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="nade" data-title="闪光弹 弹点 配合 进攻">
+          <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=800&q=70" alt="暴躁大姐姐讲解闪光弹弹点与队伍配合的进攻战术" loading="lazy">
+          <div class="article-body">
+            <div class="meta"><span class="tag">投掷物</span><span>2026-11-20</span><span>13 分钟</span></div>
+            <h3>闪到队友的不算闪光：进攻弹点的默契规则</h3>
+            <p>暴躁大姐姐列了三条团队闪光规则，让队友在无人喊话时也能自然避开。规则很简单，坚持两周后会变成肌肉记忆。</p>
+            <div class="actions">
+              <button class="act like" data-count="63">♥ 点赞 <span class="n">63</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="result-hint" id="emptyHint" hidden style="margin-top:1.2rem;color:var(--brand-deep);font-weight:700;">没有匹配的攻略，换个关键词试试，或点击"全部"恢复列表。</p>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Schedule</span>
+        <h2 id="schedule-title">日服时间表：跟着暴躁大姐姐的节奏练</h2>
+        <p>免费栏目按一周节奏更新。以下为当前周期的公开安排，具体以页面更新为准。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="tl-time">周一</span>
+          <div>
+            <h3>枪法打底：预瞄与拉枪</h3>
+            <p>20:00 更新当日训练清单，含 15 分钟准星摆放与 10 分钟移动控枪，适合刚开周、手还没热的玩家。</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-time">周三</span>
+          <div>
+            <h3>投掷物点位：一颗烟的价值</h3>
+            <p>拆解当周主灌地图的关键烟雾弹与闪光弹弹点，附带站位与出手时机，练完即可在日服排位里试手。</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-time">周五</span>
+          <div>
+            <h3>暴躁复盘：本周对局问题清单</h3>
+            <p>从社区提交的对局里挑选典型片段，逐帧指出判断错误，给出替代方案，不点名、不批判个人风格。</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-time">周日</span>
+          <div>
+            <h3>心态与沟通：把情绪变成指令</h3>
+            <p>整理一周的沟通模板与情绪记录方法，帮助玩家在连败时也维持稳定输出，内容长期免费开放。</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1580327344181-c1163234e5a0?auto=format&fit=crop&w=900&q=70" alt="日本csgo暴躁大姐姐免费专栏中的日服排位战术讨论画面" loading="lazy">
+      </div>
+      <div>
+        <span class="sec-tag">Topics</span>
+        <h2 id="topics-title">本周精选话题：日服排位的三个真实难题</h2>
+        <p>暴躁大姐姐在社区里收集到最多的问题，往往不是枪法不行，而是判断顺序错了。下面三个话题，是本周期讨论热度最高的方向。</p>
+        <ul class="check-list">
+          <li><strong>延迟与节奏：</strong>日服的 ping 波动会改变你能否先手开火，文章给出按延迟调预瞄距离的实用方法。</li>
+          <li><strong>队伍沟通：</strong>语言不通时，用简短报点代替长句，信息才有机会在对局窗口内被听到。</li>
+          <li><strong>连败止损：</strong>暴躁大姐姐主张"两连败必复盘"，先撤离对局十分钟，再决定是否继续排位。</li>
+          <li><strong>习惯清理：</strong>每个赛季挑一个坏习惯集中清理，比同时改五个动作更容易形成稳定提升。</li>
+        </ul>
+        <p style="margin-top:1.1rem;color:var(--ink-2);font-size:.95rem;">这些话题都来自真实的玩家提问与当日更新记录，暴躁大姐姐强调：规则不复杂，难的是每次对局都照着做。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Community</span>
+        <h2 id="community-title">社区声音：玩家如何评价暴躁大姐姐</h2>
+        <p>以下评价来自社区公开反馈，呈现了日本csgo暴躁大姐姐免费内容在不同段位玩家中的实际感受。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>"看完枪法那篇，我把出角前的预瞄距离缩短了半个身位，长图对枪终于不再被先手。暴躁是真暴躁，但讲得清楚。"</p>
+          <footer>— 日服黄金段位玩家 · 阿澈</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>"投掷物顺序的那篇文章救了我。以前我在进攻时先封视野，现在先封补枪通道，残局压力小了很多。"</p>
+          <footer>— 日服白金段位玩家 · 小林</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>"心态栏目里那句'把骂人的话改成三句话'特别好用。队友听懂了，我也没那么气，胜率真的上去了。"</p>
+          <footer>— 新手组队玩家 · Yui</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>"免费的复盘专栏质量意外地稳。每条问题都给了替代方案，而不是只批评。这种内容我愿意反复看。"</p>
+          <footer>— 长期卡段位玩家 · 高木</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">常见问题：关于日本csgo暴躁大姐姐免费内容</h2>
+        <p>点击问题展开答案，可同时展开多条。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日本csgo暴躁大姐姐免费内容真的全部开放吗？<span class="sign">+</span></button>
+          <div class="faq-a">核心攻略、复盘专栏与心态方法长期免费开放，读者直接浏览即可。页面中的点赞、收藏与搜索只在本地生效，不涉及账号。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴躁大姐姐的教学适合刚接触CSGO的新手吗？<span class="sign">+</span></button>
+          <div class="faq-a">适合。基础栏目从准星摆放、报点与投掷物入门讲起，难度可以按主题筛选。新手建议先看枪法打底与心态沟通两类内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么强调日服环境，不看其他赛区内容会怎样？<span class="sign">+</span></button>
+          <div class="faq-a">延迟条件、队友沟通方式与地图流行节奏都会影响判断。暴躁大姐姐把日服的实际情况作为前提，结论在本地对局里更容易落地。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">想提交自己的对局片段参与复盘，该怎么做？<span class="sign">+</span></button>
+          <div class="faq-a">社区开放片段征集入口，提交时附上段位、地图与问题点即可。复盘会隐去身份信息，只针对操作与判断顺序做出说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面的收藏和点赞会一直保留吗？<span class="sign">+</span></button>
+          <div class="faq-a">状态保存在当前浏览器，不会同步到其他设备。刷新或关闭后会恢复初始状态，这是为了保持页面简单、无需登录。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">加入暴躁大姐姐的日服训练节奏</h2>
+          <p>每周四更新内容，免费开放。把暴躁用在复盘上，把耐心留在对局里，段位会给你答案。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <a class="btn btn-ghost" href="#top">回到页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>日本csgo暴躁大姐姐免费</h4>
+        <p style="font-size:.9rem;margin:0;">以日服实战为前提的 CS:GO 内容品牌，暴躁大姐姐用可复现的步骤讲枪法、投掷物、经济与心态，核心攻略长期免费开放。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#guides">暴躁教学</a></li>
+          <li><a href="#schedule">日服时间</a></li>
+          <li><a href="#topics">精选话题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区与帮助</h4>
+        <ul>
+          <li><a href="#community">社区声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guides">免费攻略检索</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本csgo暴躁大姐姐免费 · 内容说明页</span>
+      <span>更新日期：2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本csgo暴躁大姐姐免费",
+  "alternateName":"暴躁大姐姐 CSGO 教学社区",
+  "url":"https://example.com/",
+  "description":"日本csgo暴躁大姐姐免费内容合集，暴躁大姐姐视角讲CSGO枪法、投掷物与经济管理，覆盖日服对战经验与免费攻略。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"日本csgo暴躁大姐姐免费","url":"https://example.com/"},
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"日本csgo暴躁大姐姐免费内容真的全部开放吗？","acceptedAnswer":{"@type":"Answer","text":"核心攻略、复盘专栏与心态方法长期免费开放，直接浏览即可，点赞与收藏仅在本地生效。"}},
+    {"@type":"Question","name":"暴躁大姐姐的教学适合刚接触CSGO的新手吗？","acceptedAnswer":{"@type":"Answer","text":"适合。基础栏目从准星摆放、报点与投掷物入门讲起，可按主题筛选难度。"}},
+    {"@type":"Question","name":"为什么强调日服环境？","acceptedAnswer":{"@type":"Answer","text":"延迟条件、沟通方式与地图节奏影响判断，以日服实际情况为前提更容易落地。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('#chips .chip');
+  var articles=document.querySelectorAll('#articleList .article');
+  var searchInput=document.getElementById('searchInput');
+  var resultHint=document.getElementById('resultHint');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    articles.forEach(function(art){
+      var cat=art.getAttribute('data-cat');
+      var title=art.getAttribute('data-title').toLowerCase();
+      var text=art.textContent.toLowerCase();
+      var catOk=(currentCat==='all'||cat===currentCat);
+      var qOk=(q===''||title.indexOf(q)>-1||text.indexOf(q)>-1);
+      if(catOk&&qOk){art.style.display='';shown++;}
+      else{art.style.display='none';}
+    });
+    resultHint.textContent='当前共显示 '+shown+' 篇免费攻略。';
+    emptyHint.hidden=shown!==0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-on');c.setAttribute('aria-selected','false');});
+      chip.classList.add('is-on');
+      chip.setAttribute('aria-selected','true');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞 & 收藏
+  document.querySelectorAll('.article .act.like').forEach(function(btn){
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=btn.querySelector('.n');
+      n.textContent=liked?(base+1):base;
+    });
+  });
+  document.querySelectorAll('.article .act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏这篇攻略':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
